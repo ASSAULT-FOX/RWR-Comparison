@@ -1,8 +1,8 @@
 {
-  "version": "df85dfb0c382bbc1ffbd799716b96a20fe173c24f4aacc851363bf95483e7c31",
-  "generatedAt": "2026-11-30T07:01:58+00:00",
+  "version": "84f4b34f8cbce270045c94765eb37400a27ce8d20479f295f74a50601c617f03",
+  "generatedAt": "2026-12-01T01:29:14+00:00",
   "source": "http://rwr.runningwithrifles.com/rwr_stats/view_players.php?db=pacific",
   "database": "pacific",
-  "count": 27988,
+  "count": 27994,
   "dataFile": "rwr-players-pacific.json"
 }
